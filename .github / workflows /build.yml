@@ -1,4 +1,4 @@
-name: Build banana mod
+name: Build banana 
 on:
   workflow_dispatch:
   push:
